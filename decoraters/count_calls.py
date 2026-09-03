@@ -1,20 +1,20 @@
-# def count_calls(func):
-#     c = [0]
-#     def wrapper(*args):
-#
-#         c[0]=c[0]+1
-#         print(c[0])
-#         result=func(*args)
-#         return result
-#     return wrapper
-#
-# @count_calls
-# def hello():
-#     print("hello")
-# hello()
-# hello()
-# hello()
-# print(hello.c[0])
+def count_calls(func):
+    c = [0]
+    def wrapper(*args):
+
+        c[0]=c[0]+1
+        print(c[0])
+        result=func(*args)
+        return result
+    return wrapper
+
+@count_calls
+def hello():
+    print("hello")
+hello()
+hello()
+hello()
+print(hello.c[0])
 
 
 
