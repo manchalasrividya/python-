@@ -5,14 +5,15 @@
 
 class Temperature:
     def __init__(self,celsius):
-        self.c=celsius
+        self.celsius=celsius
     @staticmethod
     def to_fahrenheit(celsius):
-        return(9/5)*celsius+32
+        f=(9/5)*celsius+32
+        return f
     def show_conversion(self):
-        f = Temperature.to_fahrenheit(self.celsius)
+        # f = self.to_fahrenheit(self.celsius)
         print("Celsius:", self.celsius)
-        print("Fahrenheit:", f)
+        print("Fahrenheit:", self.to_fahrenheit(self.celsius))
 
 t = Temperature(25)
 t.show_conversion()

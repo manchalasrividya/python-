@@ -1,99 +1,7 @@
-# class Cab:
-#     def calculate(self,vechical):
-#         if vechical=="Bike":
-#             return 100
-#         elif vechical=="Auto":
-#             return 200
-#
-#         elif vechical=="car":
-#             return 400
-#         else:
-#             return 0
-#
-# class Uber(Cab):
-#     def menu(self):
-#         print("1. Bike")
-#         print("2. Auto")
-#         print("3. Car")
-#
-#     def booking(self):
-#         self.menu()
-#         vehicle = input("Enter vehicle: ")
-#
-#         self.amount = self.calculate(vehicle)
-#         print("Fare:", self.amount)
-#
-#         self.billing()
-#
-#     def biling(self):
-#         gst = self.amount * 10 / 100
-#         total = self.amount + gst
-#
-#         if total > 1000:
-#             discount = total * 15 / 100
-#             total = total - discount
-#
-#         print("Uber Bill:", total)
-#
-# class Ola(Cab):
-#     def menu(self):
-#         def menu(self):
-#             print("1. Bike")
-#             print("2. Auto")
-#             print("3. Car")
-#
-#     def booking(self):
-#         self.menu()
-#         vehicle = input("Enter vehicle: ")
-#
-#         self.amount = self.calculate(vehicle)
-#         print("Fare:", self.amount)
-#
-#         self.billing()
-#
-#     def biling(self):
-#         gst = self.amount * 12 / 100
-#         total = self.amount + gst
-#
-#         if total > 1500:
-#             discount = total * 20 / 100
-#             total = total - discount
-#
-#         print("Ola Bill:", total)
-#         choice = input("Choose Uber or Ola: ")
-#
-#         if choice == "Uber":
-#             u = Uber()
-#             u.booking()
-#
-#         elif choice == "Ola":
-#             o = Ola()
-#             o.booking()
-#
-#         else:
-#             print("Invalid choice")
-#
-#
-#
-#         # Driver Code
-#
-# choice = input("Choose Uber or Ola: ")
-#
-# if choice == "Uber":
-#     u = Uber()
-#     u.booking()
-#
-# elif choice == "Ola":
-#     o = Ola()
-#     o.booking()
-#
-# else:
-#     print("Invalid choice")
-
 class Cab:
     def calc(self,dis,vech):
         m=0
-        if vech=="Bike"
+        if vech=="Bike":
             m=34+(dis*4)
         elif vech=="auto":
             m=50+(dis*10)
@@ -124,4 +32,46 @@ class Uber(Cab):
         bill+=bill*0.1
         if bill >1000:
             bill-=bill*0.15
-        print(f"ur bill{bill} is")
+        print(f"ur bill {bill} ")
+
+class Ola(Cab):
+    def menu(self):
+
+        print("1. Bike")
+        print("2. Auto")
+        print("3. Car")
+
+    def booking(self):
+        self.menu()
+        vech = input("Enter vehicle: ")
+        self.dis=int(input("enter distance"))
+
+
+        self.amount = self.calc(self.dis,vech)
+        print("Fare:", self.amount)
+
+        self.billing()
+
+    def billing(self):
+        gst = self.amount * 12 / 100
+        total = self.amount + gst
+
+        if total > 1500:
+            discount = total * 20 / 100
+            total = total - discount
+
+        print("Ola Bill:", total)
+choice = input("Choose Uber or Ola: ")
+
+if choice == "Uber":
+    name=input("enter namae: ")
+    age=int(input("enter age:"))
+    u = Uber(name,age)
+    u.Booking()
+
+elif choice == "Ola":
+    o = Ola()
+    o.booking()
+
+else:
+    print("Invalid choice")

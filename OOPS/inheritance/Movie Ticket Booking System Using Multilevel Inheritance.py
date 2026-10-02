@@ -21,11 +21,6 @@ class Booking(Movie):
             movie=input("Enter movie name: ")
             price=self.ticket(movie)
             total+=price
-
-
-
-
-
             self.billing(total)
 
     def billing(self, total):

@@ -1,3 +1,17 @@
+# Food Ordering System Using Multilevel Inheritance
+# Class 1: Restaurant
+# • Create a method menu(item) that returns the price of the selected food item.
+# Class 2: FoodCourt (inherits Restaurant)
+# Create the following methods:
+# • display_menu() – Display the available food items.
+# • order() – Accept the food item from the user and allow multiple orders.
+# • billing() – Display the total bill and add a packing charge of ₹20.
+# Class 3: Customer (inherits FoodCourt)
+# • Create an object of the Customer class.
+# • Call the order() method.
+from random import choice
+
+
 class Restaurant:
     def menu(self,item):
         if item=="pizza":

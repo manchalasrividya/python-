@@ -24,11 +24,6 @@ class Academy(Course):
             choice=input("do u want to add another course?:")
             if choice=="no":
                 break
-
-
-
-
-
     def biling(self):
         print(f"total amount {self.total+100}")
 class Student(Academy):

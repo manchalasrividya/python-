@@ -9,22 +9,26 @@
 # •	Validating titles before creation
 
 class Book:
-    total=0
-    def __init__(self,t,a):
-        self.title=t
-        self.author=a
-        Book.total+=1
+    total_books=0
+    def __init__(self,title,author):
+        self.title=title
+        self.author=author
+        Book.total_books+=1
     @classmethod
     def from_string(cls,book_str):
-        t,a=book_str.split("-")
-        if cls.is_valid(t):
-            b=cls(t,a)
-            return b
-        else:
-            print("Invalid Title")
+        title,author=book_str.split("-")
+        return cls(title,author)
     @staticmethod
-    def is_valid(t):
-        return len(t)>3
-    if book.is_valid("python"):
-        b1=Book
+    def is_valid(title):
+        return len(title)>=3
+
+
+b1 = Book.from_string("python-vidya")
+print(b1.title)
+print(b1.author)
+b2=Book.from_string("java-nn")
+print(b2.title)
+print(b2.author)
+
+print("Total books:", Book.total_books)
 
